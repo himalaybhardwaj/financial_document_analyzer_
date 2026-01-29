@@ -1,0 +1,20 @@
+click>=8.1.7
+crewai
+crewai-tools
+fastapi
+uvicorn
+python-multipart
+# Google AI
+google-generativeai
+langchain-google-genai
+# OpenAI (optional fallback)
+openai
+langchain-openai
+# Data handling
+pandas
+numpy
+# PDF handling
+pypdf
+# Monitoring (optional, kept from original but unpinned)
+opentelemetry-api
+opentelemetry-sdk
